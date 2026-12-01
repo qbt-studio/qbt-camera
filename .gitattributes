@@ -5,6 +5,7 @@ ios/** text eol=lf
 # Images are binary: never touch their bytes.
 *.png binary
 *.jpg binary
+*.ico binary
 # Windows batch files need CRLF.
 *.cmd text eol=crlf
 *.ps1 text eol=crlf

@@ -9,3 +9,4 @@ release/*
 !release/QBTCamera.exe
 !release/QBTCamera.ipa
 !release/QBTCamera-Windows-1.0.zip
+!release/QBTCamera-Windows-1.0.1.zip

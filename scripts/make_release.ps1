@@ -1,7 +1,7 @@
 # Builds the Windows app in Release and packs it into release\QBTCamera-Windows-<version>.zip
 # (app, virtual camera module, installer, manual).
-#   powershell -ExecutionPolicy Bypass -File scripts\make_release.ps1 [-Version 1.0]
-param([string]$Version = '1.0')
+#   powershell -ExecutionPolicy Bypass -File scripts\make_release.ps1 [-Version 1.0.1]
+param([string]$Version = '1.0.1')
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 

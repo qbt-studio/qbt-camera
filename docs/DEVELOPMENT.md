@@ -18,10 +18,10 @@
 Requirements: Visual Studio 2022 (or Build Tools) with “Desktop development with C++”, Windows SDK.
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts\make_release.ps1 -Version 1.0
+powershell -ExecutionPolicy Bypass -File scripts\make_release.ps1 -Version 1.0.1
 ```
 
-Produces `release\QBTCamera-Windows-1.0.zip` (app, camera DLL, installer, manual). For development,
+Produces `release\QBTCamera-Windows-1.0.1.zip` (app, camera DLL, installer, manual). For development,
 `windows\install_camera.ps1` registers the DLL straight from `windows\build\Release`.
 
 ## Build — iPhone

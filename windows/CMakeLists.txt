@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(QBTCameraStudio LANGUAGES CXX)
+project(QBTCameraStudio VERSION 1.0.1 LANGUAGES CXX RC)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -35,6 +35,7 @@ add_executable(QBTCamera WIN32
     host/Shell.cpp
     host/Usbmux.cpp
     host/VideoPipeline.cpp
-    host/VirtualCamera.cpp)
+    host/VirtualCamera.cpp
+    host/QBTCamera.rc)
 target_link_libraries(QBTCamera PRIVATE
     d3d11 dxgi mfplat mfuuid mfsensorgroup wmcodecdspuuid ws2_32 ole32 shell32 user32 gdi32 comctl32 dwmapi avrt d2d1 dwrite dcomp dxguid)
